@@ -4,185 +4,210 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>SYRA — Discover Beyond Ordinary</title>
-  <meta name="description" content="Discover thoughtfully selected products for modern living. Explore the world of SYRA.">
-
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="SYRA — Discover the next generation of design, technology and lifestyle.">
+  <title>SYRA — Beyond The Ordinary</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
 
+  <div class="loader" id="loader">
+    <div class="loader-logo">SYRA<span>.</span></div>
+    <div class="loader-line"><span></span></div>
+    <p>ENTERING THE NEXT ERA</p>
+  </div>
+
   <div class="announcement">
-    A NEW PERSPECTIVE ON EVERYDAY LIVING
+    A NEW ERA OF DISCOVERY <span>—</span> WELCOME TO SYRA.
   </div>
 
   <header class="navbar">
-    <a class="logo" href="index.html">SYRA<span>.</span></a>
+    <a href="#" class="logo">SYRA<span>.</span></a>
 
-    <nav>
-      <a href="#shop">Shop</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#discover">Discover</a>
       <a href="#collections">Collections</a>
-      <a href="#story">Our Story</a>
+      <a href="#featured">Featured</a>
+      <a href="#about">Our vision</a>
     </nav>
 
     <div class="nav-actions">
-      <button aria-label="Search">⌕</button>
-      <a href="#shop">Bag <span id="cart-count">0</span></a>
+      <button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
+      <a href="#featured" class="bag-link">BAG <span id="cartCount">0</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
     </div>
   </header>
 
   <main>
+    <section class="hero" id="discover">
+      <div class="hero-image"></div>
+      <div class="hero-overlay"></div>
 
-    <section class="hero">
       <div class="hero-content">
-        <p class="eyebrow">THE WORLD OF SYRA — EST. 2026</p>
-
-        <h1>
-          Discover<br>
-          beyond<br>
-          <span>ordinary.</span>
+        <div class="eyebrow reveal">A DIFFERENT KIND OF DISCOVERY</div>
+        <h1 class="hero-title">
+          <span class="reveal">BEYOND</span>
+          <span class="reveal second">THE <i>ORDINARY.</i></span>
         </h1>
-
-        <p class="hero-description">
-          A curated world of modern essentials,
-          distinctive finds and things worth discovering.
+        <p class="hero-description reveal">
+          Thoughtfully discovered. Exceptionally designed.
+          A world of products without boundaries.
         </p>
-
-        <a class="primary-btn" href="#shop">
-          EXPLORE THE COLLECTION <span>↗</span>
+        <a href="#collections" class="hero-button reveal">
+          EXPLORE THE WORLD <span>↗</span>
         </a>
-
-        <div class="hero-bottom">
-          <span>THOUGHTFULLY CURATED</span>
-          <span>01 — 03</span>
-        </div>
       </div>
 
-      <div class="hero-image">
-        <img
-          src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?w=1200&q=85"
-          alt="Minimal contemporary interior design"
-        >
-        <div class="image-caption">
-          <span>OBJECTS FOR MODERN LIVING</span>
-          <span>01 / SYRA EDIT</span>
-        </div>
+      <div class="hero-bottom">
+        <span>01 — THE BEGINNING</span>
+        <span>DESIGNED FOR WHAT'S NEXT</span>
+        <span>SCROLL TO EXPLORE ↓</span>
       </div>
     </section>
 
-    <section class="intro" id="story">
-      <p class="eyebrow">A DIFFERENT KIND OF DISCOVERY</p>
-      <h2>
-        Good design.<br>
-        Better discoveries.<br>
-        <span>Everyday inspiration.</span>
+    <section class="intro section-padding">
+      <p class="eyebrow reveal">NOT JUST ANOTHER STORE</p>
+      <h2 class="intro-heading reveal">
+        THE WORLD MOVES FORWARD.<br>
+        <span>SO SHOULD YOU.</span>
       </h2>
+      <p class="intro-text reveal">
+        From everyday essentials to extraordinary discoveries,
+        explore a carefully curated universe of things worth having.
+      </p>
     </section>
 
-    <section class="collections" id="collections">
-      <div class="section-heading">
+    <section class="collections section-padding" id="collections">
+      <div class="section-heading reveal">
         <div>
-          <p class="eyebrow">EXPLORE OUR WORLD</p>
-          <h2>Find your something.</h2>
+          <p class="eyebrow">EXPLORE YOUR WORLD</p>
+          <h2>CURATED <span>UNIVERSES.</span></h2>
         </div>
-        <span>CURATED FOR YOU ↗</span>
+        <p>Different worlds. One destination.</p>
       </div>
 
       <div class="collection-grid">
-        <a href="#shop" class="collection-card">
-          <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=800&q=85" alt="Home and living">
-          <div><span>01 / SPACE</span><h3>Home & Living ↗</h3></div>
+        <a class="collection-card collection-large reveal" href="#featured">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1200&q=85" alt="Minimal wristwatch">
+          <div class="collection-info">
+            <span>01 / TECHNOLOGY</span>
+            <h3>THE NEW<br>STANDARD.</h3>
+            <span class="collection-link">EXPLORE ↗</span>
+          </div>
         </a>
 
-        <a href="#shop" class="collection-card">
-          <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=85" alt="Technology">
-          <div><span>02 / INNOVATION</span><h3>Tech & Gadgets ↗</h3></div>
+        <a class="collection-card reveal" href="#featured">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85" alt="Fashion collection">
+          <div class="collection-info">
+            <span>02 / STYLE</span>
+            <h3>DEFINED<br>BY YOU.</h3>
+            <span class="collection-link">EXPLORE ↗</span>
+          </div>
         </a>
 
-        <a href="#shop" class="collection-card">
-          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=85" alt="Fitness">
-          <div><span>03 / MOVEMENT</span><h3>Fitness & Lifestyle ↗</h3></div>
+        <a class="collection-card reveal" href="#featured">
+          <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=900&q=85" alt="Minimal home interior">
+          <div class="collection-info">
+            <span>03 / LIVING</span>
+            <h3>SPACE TO<br>INSPIRE.</h3>
+            <span class="collection-link">EXPLORE ↗</span>
+          </div>
+        </a>
+
+        <a class="collection-card reveal" href="#featured">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85" alt="Modern sneakers">
+          <div class="collection-info">
+            <span>04 / LIFESTYLE</span>
+            <h3>MOVE<br>DIFFERENT.</h3>
+            <span class="collection-link">EXPLORE ↗</span>
+          </div>
         </a>
       </div>
     </section>
 
-    <section class="products" id="shop">
-      <div class="section-heading">
+    <section class="manifesto">
+      <div class="manifesto-image"></div>
+      <div class="manifesto-content reveal">
+        <p class="eyebrow">THE SYRA PERSPECTIVE</p>
+        <h2>LESS<br>ORDINARY.<br><span>MORE YOU.</span></h2>
+        <p>We believe discovering something exceptional should feel exceptional.</p>
+        <a href="#featured" class="text-link">DISCOVER MORE ↗</a>
+      </div>
+    </section>
+
+    <section class="featured section-padding" id="featured">
+      <div class="section-heading reveal">
         <div>
-          <p class="eyebrow">THE SYRA SELECTION</p>
-          <h2>Worth discovering.</h2>
+          <p class="eyebrow">SELECTED FOR YOU</p>
+          <h2>THE <span>DISCOVERIES.</span></h2>
         </div>
-        <span>SELECTED FINDS</span>
+        <p>A first look at what's next.</p>
       </div>
 
-      <div class="product-grid" id="product-grid">
-        <article class="product-card">
+      <div class="product-grid" id="productGrid">
+        <article class="product-card reveal">
           <div class="product-image">
-            <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=700&q=85" alt="Minimal home decor">
-            <span>THE EDIT</span>
+            <span class="product-tag">EDITOR'S PICK</span>
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=85" alt="Minimal watch">
+            <button class="quick-add" data-name="Chrono One" data-price="4999">ADD TO BAG +</button>
           </div>
-          <div class="product-info">
-            <div><h3>Modern Living Object</h3><p>Home & Living</p></div>
-            <strong>$29.00</strong>
+          <div class="product-details">
+            <div><h3>CHRONO ONE</h3><p>TIME / COLLECTION 01</p></div>
+            <span>₹4,999</span>
           </div>
-          <button class="add-btn" onclick="addToCart('Modern Living Object')">ADD TO BAG +</button>
         </article>
 
-        <article class="product-card">
+        <article class="product-card reveal">
           <div class="product-image">
-            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700&q=85" alt="Minimal watch">
-            <span>NEW FIND</span>
+            <span class="product-tag">NEW ARRIVAL</span>
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=85" alt="Premium headphones">
+            <button class="quick-add" data-name="Sonic Studio" data-price="3499">ADD TO BAG +</button>
           </div>
-          <div class="product-info">
-            <div><h3>Everyday Timepiece</h3><p>Accessories</p></div>
-            <strong>$39.00</strong>
+          <div class="product-details">
+            <div><h3>SONIC STUDIO</h3><p>AUDIO / COLLECTION 02</p></div>
+            <span>₹3,499</span>
           </div>
-          <button class="add-btn" onclick="addToCart('Everyday Timepiece')">ADD TO BAG +</button>
         </article>
 
-        <article class="product-card">
+        <article class="product-card reveal">
           <div class="product-image">
-            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700&q=85" alt="Headphones">
-            <span>POPULAR</span>
+            <span class="product-tag">SELECTED</span>
+            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=85" alt="Classic camera">
+            <button class="quick-add" data-name="Frame One" data-price="6999">ADD TO BAG +</button>
           </div>
-          <div class="product-info">
-            <div><h3>Sound Experience</h3><p>Tech & Gadgets</p></div>
-            <strong>$49.00</strong>
+          <div class="product-details">
+            <div><h3>FRAME ONE</h3><p>DESIGN / COLLECTION 03</p></div>
+            <span>₹6,999</span>
           </div>
-          <button class="add-btn" onclick="addToCart('Sound Experience')">ADD TO BAG +</button>
         </article>
       </div>
     </section>
 
-    <section class="statement">
-      <p class="eyebrow">THE SYRA PHILOSOPHY</p>
-      <h2>Not more things.<br><span>Better things.</span></h2>
-      <p>Discover products that bring something different to the everyday.</p>
+    <section class="closing section-padding" id="about">
+      <p class="eyebrow reveal">THE FUTURE IS AN OPEN INVITATION</p>
+      <h2 class="reveal">YOUR WORLD.<br>YOUR <span>NEXT.</span></h2>
+      <a href="#collections" class="hero-button reveal">START EXPLORING ↗</a>
     </section>
-
   </main>
 
-  <footer>
-    <div class="footer-brand">
-      <h2>SYRA.</h2>
-      <p>Discover beyond ordinary.</p>
-    </div>
-
-    <div class="footer-links">
-      <a href="#shop">Shop</a>
-      <a href="#story">About</a>
-      <a href="mailto:hello@yourdomain.com">Contact</a>
-    </div>
-
-    <p class="copyright">© 2026 SYRA. ALL RIGHTS RESERVED.</p>
+  <footer class="footer">
+    <a href="#" class="logo">SYRA<span>.</span></a>
+    <p>BEYOND THE ORDINARY.</p>
+    <span>© 2026 SYRA. ALL RIGHTS RESERVED.</span>
   </footer>
 
-  <script src="script.js"></script>
+  <div class="search-panel" id="searchPanel">
+    <button id="searchClose" aria-label="Close search">✕</button>
+    <p class="eyebrow">WHAT ARE YOU LOOKING FOR?</p>
+    <input type="search" id="searchInput" placeholder="Search the universe...">
+    <p id="searchMessage"></p>
+  </div>
+
+  <div class="toast" id="toast">ADDED TO YOUR BAG</div>
+
 </body>
 </html>
