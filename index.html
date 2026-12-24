@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>SYRA — Discover Beyond Ordinary</title>
+  <meta name="description" content="Discover thoughtfully selected products for modern living. Explore the world of SYRA.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="announcement">
+    A NEW PERSPECTIVE ON EVERYDAY LIVING
+  </div>
+
+  <header class="navbar">
+    <a class="logo" href="index.html">SYRA<span>.</span></a>
+
+    <nav>
+      <a href="#shop">Shop</a>
+      <a href="#collections">Collections</a>
+      <a href="#story">Our Story</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button aria-label="Search">⌕</button>
+      <a href="#shop">Bag <span id="cart-count">0</span></a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">THE WORLD OF SYRA — EST. 2026</p>
+
+        <h1>
+          Discover<br>
+          beyond<br>
+          <span>ordinary.</span>
+        </h1>
+
+        <p class="hero-description">
+          A curated world of modern essentials,
+          distinctive finds and things worth discovering.
+        </p>
+
+        <a class="primary-btn" href="#shop">
+          EXPLORE THE COLLECTION <span>↗</span>
+        </a>
+
+        <div class="hero-bottom">
+          <span>THOUGHTFULLY CURATED</span>
+          <span>01 — 03</span>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?w=1200&q=85"
+          alt="Minimal contemporary interior design"
+        >
+        <div class="image-caption">
+          <span>OBJECTS FOR MODERN LIVING</span>
+          <span>01 / SYRA EDIT</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro" id="story">
+      <p class="eyebrow">A DIFFERENT KIND OF DISCOVERY</p>
+      <h2>
+        Good design.<br>
+        Better discoveries.<br>
+        <span>Everyday inspiration.</span>
+      </h2>
+    </section>
+
+    <section class="collections" id="collections">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">EXPLORE OUR WORLD</p>
+          <h2>Find your something.</h2>
+        </div>
+        <span>CURATED FOR YOU ↗</span>
+      </div>
+
+      <div class="collection-grid">
+        <a href="#shop" class="collection-card">
+          <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=800&q=85" alt="Home and living">
+          <div><span>01 / SPACE</span><h3>Home & Living ↗</h3></div>
+        </a>
+
+        <a href="#shop" class="collection-card">
+          <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800&q=85" alt="Technology">
+          <div><span>02 / INNOVATION</span><h3>Tech & Gadgets ↗</h3></div>
+        </a>
+
+        <a href="#shop" class="collection-card">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=85" alt="Fitness">
+          <div><span>03 / MOVEMENT</span><h3>Fitness & Lifestyle ↗</h3></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="products" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE SYRA SELECTION</p>
+          <h2>Worth discovering.</h2>
+        </div>
+        <span>SELECTED FINDS</span>
+      </div>
+
+      <div class="product-grid" id="product-grid">
+        <article class="product-card">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=700&q=85" alt="Minimal home decor">
+            <span>THE EDIT</span>
+          </div>
+          <div class="product-info">
+            <div><h3>Modern Living Object</h3><p>Home & Living</p></div>
+            <strong>$29.00</strong>
+          </div>
+          <button class="add-btn" onclick="addToCart('Modern Living Object')">ADD TO BAG +</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700&q=85" alt="Minimal watch">
+            <span>NEW FIND</span>
+          </div>
+          <div class="product-info">
+            <div><h3>Everyday Timepiece</h3><p>Accessories</p></div>
+            <strong>$39.00</strong>
+          </div>
+          <button class="add-btn" onclick="addToCart('Everyday Timepiece')">ADD TO BAG +</button>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700&q=85" alt="Headphones">
+            <span>POPULAR</span>
+          </div>
+          <div class="product-info">
+            <div><h3>Sound Experience</h3><p>Tech & Gadgets</p></div>
+            <strong>$49.00</strong>
+          </div>
+          <button class="add-btn" onclick="addToCart('Sound Experience')">ADD TO BAG +</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="statement">
+      <p class="eyebrow">THE SYRA PHILOSOPHY</p>
+      <h2>Not more things.<br><span>Better things.</span></h2>
+      <p>Discover products that bring something different to the everyday.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <h2>SYRA.</h2>
+      <p>Discover beyond ordinary.</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="#shop">Shop</a>
+      <a href="#story">About</a>
+      <a href="mailto:hello@yourdomain.com">Contact</a>
+    </div>
+
+    <p class="copyright">© 2026 SYRA. ALL RIGHTS RESERVED.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
