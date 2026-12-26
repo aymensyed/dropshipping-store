@@ -6,208 +6,292 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#080808">
   <meta name="description" content="SYRA — Discover the next generation of design, technology and lifestyle.">
-  <title>SYRA — Beyond The Ordinary</title>
+
+  <title>SYRA — Beyond Ordinary</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
 </head>
+
 <body>
 
   <div class="loader" id="loader">
     <div class="loader-logo">SYRA<span>.</span></div>
-    <div class="loader-line"><span></span></div>
-    <p>ENTERING THE NEXT ERA</p>
+    <div class="loader-line"></div>
   </div>
 
   <div class="announcement">
-    A NEW ERA OF DISCOVERY <span>—</span> WELCOME TO SYRA.
+    DISCOVER SOMETHING DIFFERENT — WELCOME TO SYRA.
   </div>
 
-  <header class="navbar">
+  <header class="header">
     <a href="#" class="logo">SYRA<span>.</span></a>
 
-    <nav class="nav-links" id="navLinks">
-      <a href="#discover">Discover</a>
-      <a href="#collections">Collections</a>
-      <a href="#featured">Featured</a>
-      <a href="#about">Our vision</a>
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#collection">Collection</a>
+      <a href="#about">Our Story</a>
+      <a href="#contact">Contact</a>
     </nav>
 
-    <div class="nav-actions">
+    <div class="header-actions">
       <button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
-      <a href="#featured" class="bag-link">BAG <span id="cartCount">0</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+      <button class="cart-btn" id="cartToggle">
+        BAG <span id="cartCount">0</span>
+      </button>
+      <button class="menu-btn" id="menuToggle" aria-label="Open menu">☰</button>
     </div>
   </header>
 
-  <main>
-    <section class="hero" id="discover">
-      <div class="hero-image"></div>
-      <div class="hero-overlay"></div>
+  <div class="search-panel" id="searchPanel">
+    <input type="text" id="searchInput" placeholder="Search products...">
+    <button id="searchClose">✕</button>
+  </div>
 
-      <div class="hero-content">
-        <div class="eyebrow reveal">A DIFFERENT KIND OF DISCOVERY</div>
-        <h1 class="hero-title">
-          <span class="reveal">BEYOND</span>
-          <span class="reveal second">THE <i>ORDINARY.</i></span>
-        </h1>
-        <p class="hero-description reveal">
-          Thoughtfully discovered. Exceptionally designed.
-          A world of products without boundaries.
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+
+      <div class="hero-content reveal">
+        <p class="eyebrow">THE NEW STANDARD OF DISCOVERY</p>
+
+        <h1>BEYOND<br><span>ORDINARY.</span></h1>
+
+        <p class="hero-description">
+          A curated universe of design, technology and lifestyle.
+          Discover pieces that redefine everyday living.
         </p>
-        <a href="#collections" class="hero-button reveal">
-          EXPLORE THE WORLD <span>↗</span>
+
+        <a href="#collection" class="primary-btn">
+          EXPLORE COLLECTION <span>↗</span>
         </a>
       </div>
 
       <div class="hero-bottom">
-        <span>01 — THE BEGINNING</span>
-        <span>DESIGNED FOR WHAT'S NEXT</span>
+        <span>01 — 03</span>
+        <span>CURATED FOR THE UNEXPECTED</span>
         <span>SCROLL TO EXPLORE ↓</span>
       </div>
     </section>
 
-    <section class="intro section-padding">
-      <p class="eyebrow reveal">NOT JUST ANOTHER STORE</p>
-      <h2 class="intro-heading reveal">
-        THE WORLD MOVES FORWARD.<br>
-        <span>SO SHOULD YOU.</span>
-      </h2>
-      <p class="intro-text reveal">
-        From everyday essentials to extraordinary discoveries,
-        explore a carefully curated universe of things worth having.
+    <section class="ticker">
+      <div class="ticker-track">
+        <span>DESIGN WITHOUT LIMITS ✳</span>
+        <span>DISCOVER MORE ✳</span>
+        <span>LIVE DIFFERENTLY ✳</span>
+        <span>DESIGN WITHOUT LIMITS ✳</span>
+        <span>DISCOVER MORE ✳</span>
+        <span>LIVE DIFFERENTLY ✳</span>
+      </div>
+    </section>
+
+    <section class="intro section-padding reveal" id="about">
+      <p class="eyebrow">A DIFFERENT PERSPECTIVE</p>
+      <h2>Not just products.<br><span>A point of view.</span></h2>
+      <p>
+        SYRA brings together thoughtful design, emerging trends and
+        everyday essentials. We believe the things around you should
+        reflect the way you see the world.
       </p>
     </section>
 
-    <section class="collections section-padding" id="collections">
+    <section class="collection section-padding" id="collection">
+
       <div class="section-heading reveal">
         <div>
-          <p class="eyebrow">EXPLORE YOUR WORLD</p>
-          <h2>CURATED <span>UNIVERSES.</span></h2>
+          <p class="eyebrow">THE SYRA EDIT</p>
+          <h2>Explore <span>the collection.</span></h2>
         </div>
-        <p>Different worlds. One destination.</p>
+        <p>Objects worth discovering.</p>
       </div>
 
-      <div class="collection-grid">
-        <a class="collection-card collection-large reveal" href="#featured">
-          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1200&q=85" alt="Minimal wristwatch">
-          <div class="collection-info">
-            <span>01 / TECHNOLOGY</span>
-            <h3>THE NEW<br>STANDARD.</h3>
-            <span class="collection-link">EXPLORE ↗</span>
-          </div>
-        </a>
-
-        <a class="collection-card reveal" href="#featured">
-          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85" alt="Fashion collection">
-          <div class="collection-info">
-            <span>02 / STYLE</span>
-            <h3>DEFINED<br>BY YOU.</h3>
-            <span class="collection-link">EXPLORE ↗</span>
-          </div>
-        </a>
-
-        <a class="collection-card reveal" href="#featured">
-          <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=900&q=85" alt="Minimal home interior">
-          <div class="collection-info">
-            <span>03 / LIVING</span>
-            <h3>SPACE TO<br>INSPIRE.</h3>
-            <span class="collection-link">EXPLORE ↗</span>
-          </div>
-        </a>
-
-        <a class="collection-card reveal" href="#featured">
-          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85" alt="Modern sneakers">
-          <div class="collection-info">
-            <span>04 / LIFESTYLE</span>
-            <h3>MOVE<br>DIFFERENT.</h3>
-            <span class="collection-link">EXPLORE ↗</span>
-          </div>
-        </a>
-      </div>
-    </section>
-
-    <section class="manifesto">
-      <div class="manifesto-image"></div>
-      <div class="manifesto-content reveal">
-        <p class="eyebrow">THE SYRA PERSPECTIVE</p>
-        <h2>LESS<br>ORDINARY.<br><span>MORE YOU.</span></h2>
-        <p>We believe discovering something exceptional should feel exceptional.</p>
-        <a href="#featured" class="text-link">DISCOVER MORE ↗</a>
-      </div>
-    </section>
-
-    <section class="featured section-padding" id="featured">
-      <div class="section-heading reveal">
-        <div>
-          <p class="eyebrow">SELECTED FOR YOU</p>
-          <h2>THE <span>DISCOVERIES.</span></h2>
-        </div>
-        <p>A first look at what's next.</p>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="all">ALL</button>
+        <button class="filter" data-category="tech">TECH</button>
+        <button class="filter" data-category="lifestyle">LIFESTYLE</button>
+        <button class="filter" data-category="accessories">ACCESSORIES</button>
       </div>
 
       <div class="product-grid" id="productGrid">
-        <article class="product-card reveal">
+
+        <article class="product-card reveal" data-category="tech">
           <div class="product-image">
-            <span class="product-tag">EDITOR'S PICK</span>
-            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=85" alt="Minimal watch">
-            <button class="quick-add" data-name="Chrono One" data-price="4999">ADD TO BAG +</button>
+            <span class="product-tag">FEATURED</span>
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=900" alt="Premium headphones">
+            <button class="quick-add" data-id="1">ADD TO BAG +</button>
           </div>
-          <div class="product-details">
-            <div><h3>CHRONO ONE</h3><p>TIME / COLLECTION 01</p></div>
-            <span>₹4,999</span>
+          <div class="product-info">
+            <div>
+              <h3>Studio Headphones</h3>
+              <p>TECH / AUDIO</p>
+            </div>
+            <span>₹2,499</span>
           </div>
         </article>
 
-        <article class="product-card reveal">
+        <article class="product-card reveal" data-category="lifestyle">
           <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=900" alt="Minimal watch">
+            <button class="quick-add" data-id="2">ADD TO BAG +</button>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Minimal Timepiece</h3>
+              <p>LIFESTYLE / DESIGN</p>
+            </div>
+            <span>₹3,299</span>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="tech">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?w=900" alt="Wireless earbuds">
+            <button class="quick-add" data-id="3">ADD TO BAG +</button>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Wireless Sound</h3>
+              <p>TECH / AUDIO</p>
+            </div>
+            <span>₹1,799</span>
+          </div>
+        </article>
+
+        <article class="product-card reveal" data-category="accessories">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=900" alt="Retro camera">
             <span class="product-tag">NEW ARRIVAL</span>
-            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=85" alt="Premium headphones">
-            <button class="quick-add" data-name="Sonic Studio" data-price="3499">ADD TO BAG +</button>
+            <button class="quick-add" data-id="4">ADD TO BAG +</button>
           </div>
-          <div class="product-details">
-            <div><h3>SONIC STUDIO</h3><p>AUDIO / COLLECTION 02</p></div>
-            <span>₹3,499</span>
+          <div class="product-info">
+            <div>
+              <h3>Retro Camera</h3>
+              <p>ACCESSORIES / CREATIVE</p>
+            </div>
+            <span>₹4,499</span>
           </div>
         </article>
 
-        <article class="product-card reveal">
+        <article class="product-card reveal" data-category="lifestyle">
           <div class="product-image">
-            <span class="product-tag">SELECTED</span>
-            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=85" alt="Classic camera">
-            <button class="quick-add" data-name="Frame One" data-price="6999">ADD TO BAG +</button>
+            <img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?w=900" alt="Lifestyle interior">
+            <button class="quick-add" data-id="5">ADD TO BAG +</button>
           </div>
-          <div class="product-details">
-            <div><h3>FRAME ONE</h3><p>DESIGN / COLLECTION 03</p></div>
-            <span>₹6,999</span>
+          <div class="product-info">
+            <div>
+              <h3>Modern Living</h3>
+              <p>LIFESTYLE / HOME</p>
+            </div>
+            <span>₹1,299</span>
           </div>
         </article>
+
+        <article class="product-card reveal" data-category="accessories">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=900" alt="Designer sneakers">
+            <button class="quick-add" data-id="6">ADD TO BAG +</button>
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Everyday Motion</h3>
+              <p>ACCESSORIES / STYLE</p>
+            </div>
+            <span>₹2,899</span>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="no-results" id="noResults">No products found. Try another search.</p>
+
+    </section>
+
+    <section class="statement reveal">
+      <div class="statement-content">
+        <p class="eyebrow">THE WORLD IS YOURS TO EXPLORE</p>
+        <h2>Find your<br><span>next favourite.</span></h2>
+        <a href="#collection" class="primary-btn">DISCOVER SYRA ↗</a>
       </div>
     </section>
 
-    <section class="closing section-padding" id="about">
-      <p class="eyebrow reveal">THE FUTURE IS AN OPEN INVITATION</p>
-      <h2 class="reveal">YOUR WORLD.<br>YOUR <span>NEXT.</span></h2>
-      <a href="#collections" class="hero-button reveal">START EXPLORING ↗</a>
+    <section class="benefits section-padding">
+      <div class="benefit reveal">
+        <span>01</span>
+        <h3>Curated Selection</h3>
+        <p>Discover products selected for their design and everyday appeal.</p>
+      </div>
+
+      <div class="benefit reveal">
+        <span>02</span>
+        <h3>Worldwide Vision</h3>
+        <p>A modern shopping experience built for a global audience.</p>
+      </div>
+
+      <div class="benefit reveal">
+        <span>03</span>
+        <h3>Always Evolving</h3>
+        <p>New discoveries and fresh collections, always on the horizon.</p>
+      </div>
     </section>
+
+    <section class="newsletter section-padding reveal" id="contact">
+      <p class="eyebrow">STAY IN THE LOOP</p>
+      <h2>Something new<br>is always <span>coming.</span></h2>
+
+      <form id="newsletterForm">
+        <input type="email" id="newsletterEmail" placeholder="Your email address" required>
+        <button type="submit">SUBSCRIBE ↗</button>
+      </form>
+
+      <p id="newsletterMessage"></p>
+    </section>
+
   </main>
 
   <footer class="footer">
-    <a href="#" class="logo">SYRA<span>.</span></a>
-    <p>BEYOND THE ORDINARY.</p>
-    <span>© 2026 SYRA. ALL RIGHTS RESERVED.</span>
+    <div class="footer-top">
+      <a href="#" class="logo">SYRA<span>.</span></a>
+      <p>BEYOND ORDINARY. ALWAYS.</p>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 SYRA. ALL RIGHTS RESERVED.</span>
+      <div>
+        <a href="#home">HOME</a>
+        <a href="#collection">COLLECTION</a>
+        <a href="#contact">CONTACT</a>
+      </div>
+    </div>
   </footer>
 
-  <div class="search-panel" id="searchPanel">
-    <button id="searchClose" aria-label="Close search">✕</button>
-    <p class="eyebrow">WHAT ARE YOU LOOKING FOR?</p>
-    <input type="search" id="searchInput" placeholder="Search the universe...">
-    <p id="searchMessage"></p>
-  </div>
+  <div class="cart-overlay" id="cartOverlay"></div>
 
-  <div class="toast" id="toast">ADDED TO YOUR BAG</div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h2>YOUR BAG <span id="drawerCount">(0)</span></h2>
+      <button id="cartClose">✕</button>
+    </div>
 
+    <div class="cart-items" id="cartItems">
+      <p class="empty-cart">Your bag is currently empty.</p>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>SUBTOTAL</span>
+        <strong id="cartTotal">₹0</strong>
+      </div>
+      <p>Shipping and taxes calculated at checkout.</p>
+      <button class="checkout-btn" id="checkoutBtn">CONTINUE TO CHECKOUT ↗</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast">Added to bag</div>
+
+  <script src="script.js"></script>
 </body>
 </html>
